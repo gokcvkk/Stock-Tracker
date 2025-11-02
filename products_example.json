@@ -1,0 +1,17 @@
+[
+  {
+    "brand": "zara",
+    "product_id": "01234567",
+    "label": "My Zara Sweat",
+    "notify_sizes": ["M", "L"],
+    "notify_any_size": false
+  },
+  {
+    "brand": "bershka",
+    "product_id": "987654",
+    "label": "Bershka Tee",
+    "notify_sizes": [],
+    "notify_any_size": true
+  }
+]
+

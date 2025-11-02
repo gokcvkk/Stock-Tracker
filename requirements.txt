@@ -1,0 +1,6 @@
+PySide6>=6.8.0
+requests>=2.31.0
+Pillow>=10.0.0
+plyer>=2.1.0
+pygame>=2.0.0
+
