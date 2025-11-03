@@ -123,7 +123,7 @@ class ProductWidget(QWidget):
 class StockApp(QWidget):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Stok Takip - GitHub Ready")
+        self.setWindowTitle("Stok Takip")
         self.setFixedSize(480, 640)
         self.products = {}  
         self.threads = {}
@@ -471,4 +471,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
